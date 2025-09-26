@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acomodações e Day Use - Granville Eco Resort</title>
+    
+    <!-- Não precisamos do CSS do Carrossel aqui -->
+    
+    <!-- Nosso CSS e Ícones -->
+    <link rel="stylesheet" href="style-granville.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO COM MENU DE NAVEGAÇÃO -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="https://i.ibb.co/bFz7vW0/logo-granville.png" alt="Logo Granville Eco Resort">
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Início</a></li>
+                <!-- O link ativo agora é este -->
+                <li class="nav-item"><a href="acomodacoes.html" class="nav-link active">Acomodações</a></li>
+                <li class="nav-item"><a href="galeria.html" class="nav-link">Galeria</a></li>
+            </ul>
+            <a href="reserva.html" class="nav-button">Reservar Agora</a>
+        </div>
+    </nav>
+
+    <!-- CABEÇALHO DA PÁGINA -->
+    <header class="page-header">
+        <div class="page-header-overlay"></div>
+        <h1>Nossas Experiências</h1>
+        <p>Conforto para sua noite, diversão para o seu dia.</p>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA PÁGINA -->
+    <main>
+        <section class="pricing-section">
+            
+            <!-- CATEGORIA HOSPEDAGEM -->
+            <div class="pricing-category">
+                <div class="category-title">
+                    <i class="fas fa-bed"></i>
+                    <h2>Hospedagem</h2>
+                </div>
+                <p class="category-description">Nossas diárias garantem uma noite de sono tranquila e acesso completo ao resort. Todas as opções incluem um café da manhã especial, acesso à área de lazer e estacionamento 24h.</p>
+                
+                <div class="accommodation-cards">
+                    <!-- Card Super Luxo -->
+                    <div class="accommodation-card">
+                        <img src="./quarto.jpg" alt="Quarto Super Luxo">
+                        <div class="card-content">
+                            <h3>Quarto Super Luxo</h3>
+                            <p class="price">R$ 500,00 <span>/ diária para casal</span></p>
+                            <p class="card-description">O máximo de conforto e sofisticação, com vista privilegiada e amenidades exclusivas para uma experiência inesquecível.</p>
+                            <a href="reserva.html" class="card-button">Reservar Super Luxo</a>
+                        </div>
+                    </div>
+                    <!-- Card Luxo -->
+                    <div class="accommodation-card">
+                        <img src="https://i.ibb.co/k2xJvLq/granville-slide3.jpg" alt="Quarto Luxo">
+                        <div class="card-content">
+                            <h3>Quarto Luxo</h3>
+                            <p class="price">R$ 430,00 <span>/ diária para casal</span></p>
+                            <p class="card-description">Elegância e conforto na medida certa para você relaxar após um dia de diversão em nosso resort.</p>
+                            <a href="reserva.html" class="card-button">Reservar Luxo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CATEGORIA DAY USE -->
+            <div class="pricing-category">
+                <div class="category-title">
+                    <i class="fas fa-sun"></i>
+                    <h2>Day Use</h2>
+                </div>
+                <p class="category-description">Perfeito para quem quer aproveitar um dia inteiro de diversão e relaxamento. Nosso Day Use funciona diariamente das 10h às 18h.</p>
+                
+                <div class="dayuse-cards">
+                    <div class="dayuse-card"><h4>Adulto</h4><p>R$ 40,00</p></div>
+                    <div class="dayuse-card"><h4>Crianças <span>(6 a 12 anos)</span></h4><p>R$ 20,00</p></div>
+                    <div class="dayuse-card"><h4>Crianças <span>(abaixo de 6)</span></h4><p>Grátis</p></div>
+                </div>
+                <div class="dayuse-info">
+                    <p><strong>Incluso:</strong> Acesso irrestrito a nossa área de lazer, incluindo parque aquático, salão de jogos, quadras de esportes, área infantil e muito mais. Aqui a diversão é garantida!</p>
+                    <a href="reserva.html" class="cta-button">Reservar Day Use</a>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- O rodapé é o mesmo, então não precisa mexer -->
+    <footer class="footer">
+        <p>&copy; 2025 Granville Eco Resort. Todos os direitos reservados.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/granvilleecoresort/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/557781440736" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p class="dev-signature">Desenvolvido por Ricardo Amorim</p>
+    </footer>
+
+    <!-- O script do menu que esconde/mostra ao rolar -->
+    <script src="script-granville.js"></script>
+
+</body>
+</html>

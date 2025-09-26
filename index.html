@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Granville Eco Resort - Sua Experiência de Luxo e Natureza</title>
+    
+    <!-- CSS do Carrossel (Slick Slider) - Essencial -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    
+    <!-- Nosso CSS e Ícones -->
+    <link rel="stylesheet" href="style-granville.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO COM MENU DE NAVEGAÇÃO -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+               
+                <img src="./logo.jpg" alt="Logo Granville Eco Resort">
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Início</a></li>
+                <li class="nav-item"><a href="acomodacoes.html" class="nav-link">Acomodações</a></li>
+                <li class="nav-item"><a href="galeria.html" class="nav-link">Galeria</a></li>
+            </ul>
+            <a href="reserva.html" class="nav-button">Reservar Agora</a>
+        </div>
+    </nav>
+
+    <!-- SEÇÃO HERO COM CARROSSEL DE FOTOS -->
+    <header class="hero-section">
+        <div class="hero-carousel">
+            <!-- Imagens de alta qualidade do resort -->
+            <div class="slide" style="background-image: url('./piscina1.jpg');"></div>
+            <div class="slide" style="background-image: url('./riodeconta.jpg');"></div>
+            <div class="slide" style="background-image: url('./escada.jpg');"></div>
+            <div class="slide" style="background-image: url('./piscina.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h1>Onde a Natureza Encontra o Luxo</h1>
+            <p>Sua nova definição de paraíso em Rio de Conta.</p>
+        </div>
+    </header>
+
+    <!-- SEÇÃO DE BOAS-VINDAS -->
+    <main>
+        <section class="welcome-section">
+            <div class="welcome-content">
+                <h2>Bem-vindo ao Granville Eco Resort</h2>
+                <p>Mais que uma hospedagem, uma experiência completa. Aqui, cada detalhe é pensado para seu conforto, lazer e conexão com a natureza exuberante que nos cerca. Relaxe em nossas piscinas, desfrute de nossa gastronomia e crie memórias inesquecíveis.</p>
+                <div class="features-grid">
+                    <div class="feature-item"><i class="fas fa-water-ladder"></i><span>Piscinas Incríveis</span></div>
+                    <div class="feature-item"><i class="fas fa-utensils"></i><span>Alta Gastronomia</span></div>
+                    <div class="feature-item"><i class="fas fa-bed"></i><span>Acomodações de Luxo</span></div>
+                    <div class="feature-item"><i class="fas fa-tree"></i><span>Contato com a Natureza</span></div>
+                </div>
+                <a href="acomodacoes.html" class="cta-button">Conheça Nossas Opções</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Granville Eco Resort. Todos os direitos reservados.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/granvilleecoresort/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/557781440736" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p class="dev-signature">Desenvolvido por Ricardo Amorim</p>
+    </footer>
+
+    <!-- SCRIPTS (jQuery e Slick Slider) - Essenciais para o carrossel -->
+    <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <!-- Nosso Script -->
+    <script src="script-granville.js"></script>
+
+</body>
+</html>

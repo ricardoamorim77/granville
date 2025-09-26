@@ -1,0 +1,415 @@
+/* Importando fontes de luxo */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+/* Variáveis de Cor para fácil manutenção */
+:root {
+    --primary-color: #8B4513; /* Um tom de marrom/madeira sofisticado */
+    --secondary-color: #1A4D2E; /* Verde escuro da natureza */
+    --text-color: #333;
+    --light-text-color: #f4f4f4;
+    --background-color: #FDFDFD;
+    --gold-accent: #DAA520; /* Dourado para detalhes de luxo */
+}
+
+/* Reset e Estilos Globais */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.8;
+    font-weight: 300;
+}
+
+h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 700; }
+
+/* --- Barra de Navegação --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: top 0.3s;
+}
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+.nav-logo img { height: 50px; }
+.nav-menu { display: flex; list-style: none; }
+.nav-item { margin: 0 15px; }
+.nav-link {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 400;
+    position: relative;
+    padding: 5px 0;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+.nav-button {
+    text-decoration: none;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+}
+.nav-button:hover { background-color: var(--gold-accent); }
+
+/* --- Seção Hero com Carrossel --- */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+.hero-carousel .slide {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+.hero-text {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: #fff;
+    z-index: 10;
+}
+.hero-text h1 { font-size: 4.5em; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+.hero-text p { font-size: 1.2em; font-weight: 300; }
+
+/* --- Seção de Boas-Vindas --- */
+.welcome-section { padding: 80px 20px; }
+.welcome-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+.welcome-content h2 { font-size: 3em; color: var(--primary-color); margin-bottom: 20px; }
+.welcome-content p { font-size: 1.1em; color: #555; margin-bottom: 40px; }
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.feature-item i { font-size: 2.5em; color: var(--gold-accent); }
+.feature-item span { font-weight: 600; color: var(--secondary-color); }
+.cta-button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: transform 0.3s ease;
+}
+.cta-button:hover { transform: scale(1.05); }
+
+/* --- Rodapé --- */
+.footer {
+    background-color: #222;
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 40px 20px;
+}
+.social-links { margin: 10px 0; }
+.social-links a {
+    color: var(--light-text-color);
+    margin: 0 15px;
+    font-size: 1.5em;
+    transition: color 0.3s ease;
+}
+.social-links a:hover { color: var(--gold-accent); }
+.dev-signature { font-size: 0.8em; color: #888; margin-top: 20px; }
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+    .nav-menu, .nav-button { display: none; } /* Simplificando para um menu hamburguer futuro */
+    .hero-text h1 { font-size: 2.5em; }
+    .welcome-content h2 { font-size: 2.2em; }
+}
+/* --- ESTILOS PARA PÁGINAS INTERNAS --- */
+
+/* Cabeçalho das páginas (Acomodações, Galeria, etc) */
+.page-header {
+    position: relative;
+    padding: 120px 20px 60px;
+    text-align: center;
+    color: #fff;
+    background: url('https://i.ibb.co/9gKzC2B/granville-slide4.jpg') no-repeat center center/cover;
+}
+.page-header-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+.page-header h1, .page-header p {
+    position: relative;
+    z-index: 2;
+}
+.page-header h1 {
+    font-size: 3.5em;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+}
+
+/* Seção de Preços (Acomodações e Day Use) */
+.pricing-section {
+    padding: 80px 20px;
+}
+.pricing-category {
+    max-width: 1100px;
+    margin: 0 auto 80px auto;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+.category-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.category-title i {
+    font-size: 2.5em;
+    color: var(--gold-accent);
+}
+.category-title h2 {
+    font-size: 2.8em;
+    color: var(--primary-color);
+}
+.category-description {
+    color: #555;
+    margin-bottom: 40px;
+    font-size: 1.1em;
+}
+
+/* Cards de Acomodação */
+.accommodation-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.accommodation-card {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+.accommodation-card:hover {
+    transform: translateY(-10px);
+}
+.accommodation-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.card-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Faz o conteúdo ocupar o espaço restante */
+}
+.card-content h3 {
+    font-size: 1.8em;
+    color: var(--secondary-color);
+}
+.card-content .price {
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 5px 0 15px 0;
+}
+.price span {
+    font-size: 0.5em;
+    font-weight: 400;
+    color: #777;
+}
+.card-description {
+    margin-bottom: 20px;
+    flex-grow: 1; /* Empurra o botão para baixo */
+}
+.card-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 12px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+}
+.card-button:hover {
+    background-color: var(--gold-accent);
+}
+
+/* Cards de Day Use */
+.dayuse-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.dayuse-card {
+    background-color: var(--background-color);
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+.dayuse-card h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+.dayuse-card h4 span { font-weight: 400; }
+.dayuse-card p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+.dayuse-info {
+    max-width: 600px;
+    margin: 30px auto 0 auto;
+    text-align: center;
+}
+.dayuse-info p { margin-bottom: 20px; }
+
+/* Ajustes de Responsividade para a nova página */
+@media (max-width: 900px) {
+    .accommodation-cards {
+        grid-template-columns: 1fr; /* Uma coluna em telas menores */
+    }
+}
+/* --- ESTILOS PARA PÁGINA DA GALERIA --- */
+
+.gallery-page-section {
+    padding: 80px 20px;
+}
+
+.gallery-grid-full {
+    display: grid;
+    /* Cria colunas flexíveis que se adaptam ao tamanho da tela */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.gallery-item-full {
+    overflow: hidden; /* Garante que a imagem não vaze ao dar zoom */
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    height: 250px; /* Altura fixa para todos os itens */
+}
+
+.gallery-item-full img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* A propriedade mágica para preencher sem distorcer */
+    transition: transform 0.4s ease; /* Animação suave de zoom */
+}
+
+.gallery-item-full:hover img {
+    transform: scale(1.1); /* Efeito de zoom ao passar o mouse */
+}
+/* --- ESTILOS PARA PÁGINA DE RESERVA --- */
+
+.booking-section {
+    padding: 80px 20px;
+    background-color: var(--background-color);
+}
+
+.booking-form {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.2);
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.submit-button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
